@@ -1,0 +1,10 @@
+{
+  "description": "Explore and organize the attached content in one convenient place, making it easier to find and use the information you need.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
